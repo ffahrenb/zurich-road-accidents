@@ -28,9 +28,9 @@
   "baeume": {
     "random_forest": 500,
     "xgboost_max": 1000,
-    "xgboost_runden_gewaehlt": 165
+    "xgboost_runden_gewaehlt": 152
   },
-  "threads": 8,
+  "threads": 4,
   "modelle_zufallssplit": ["Basislinie", "Regel (verletzliche Gruppen)", "LR ohne Unfalltyp", "LR voll", "Random Forest"],
   "bestes_getuntes_modell": "Random Forest",
   "descope": [
@@ -39,52 +39,52 @@
     "3: Racing-Kandidaten reduziert"
   ],
   "laufzeit_sekunden": {
-    "gesamt": 610.4,
+    "gesamt": 953.3,
     "bootstrap": {
       "zeitlich": 4.2,
-      "zufaellig": 4.1
+      "zufaellig": 4.2
     },
     "je_modell": {
       "Basislinie": {
         "zeitlich_fit": 0,
         "zeitlich_predict": 0,
-        "zeitlich_interpretation": 0.1,
+        "zeitlich_interpretation": 0,
         "zufaellig_fit": 0,
         "zufaellig_predict": 0
       },
       "Elastic Net": {
-        "zeitlich_tuning": 21,
-        "zeitlich_fit": 1.3,
+        "zeitlich_tuning": 26.9,
+        "zeitlich_fit": 1.5,
         "zeitlich_predict": 0.1,
-        "zeitlich_interpretation": 3.1
+        "zeitlich_interpretation": 3.8
       },
       "GAM": {
         "zeitlich_fit": 0.3,
         "zeitlich_predict": 0,
-        "zeitlich_interpretation": 1.8
+        "zeitlich_interpretation": 2.4
       },
       "LR ohne Unfalltyp": {
-        "zeitlich_fit": 2.1,
+        "zeitlich_fit": 3.3,
         "zeitlich_predict": 0.1,
-        "zeitlich_interpretation": 1.9,
-        "zufaellig_fit": 2.5,
+        "zeitlich_interpretation": 4.2,
+        "zufaellig_fit": 0.7,
         "zufaellig_predict": 0.1
       },
       "LR voll": {
-        "zeitlich_fit": 0.9,
+        "zeitlich_fit": 1.1,
         "zeitlich_predict": 0.1,
-        "zeitlich_interpretation": 2.4,
-        "zufaellig_fit": 1.2,
-        "zufaellig_predict": 0.1
+        "zeitlich_interpretation": 5.9,
+        "zufaellig_fit": 1.3,
+        "zufaellig_predict": 0.4
       },
       "Random Forest": {
-        "zeitlich_tuning": 118,
-        "zeitlich_fit": 3.9,
-        "zeitlich_predict": 0.9,
-        "zeitlich_interpretation": 30.6,
-        "zufaellig_tuning": 154,
-        "zufaellig_fit": 3.6,
-        "zufaellig_predict": 0.9
+        "zeitlich_tuning": 234.7,
+        "zeitlich_fit": 7.6,
+        "zeitlich_predict": 1.2,
+        "zeitlich_interpretation": 39.5,
+        "zufaellig_tuning": 290.5,
+        "zufaellig_fit": 7.5,
+        "zufaellig_predict": 1
       },
       "Regel (verletzliche Gruppen)": {
         "zeitlich_fit": 0,
@@ -94,10 +94,10 @@
         "zufaellig_predict": 0
       },
       "XGBoost": {
-        "zeitlich_tuning": 246.8,
-        "zeitlich_fit": 1.9,
+        "zeitlich_tuning": 306.2,
+        "zeitlich_fit": 1.8,
         "zeitlich_predict": 0.1,
-        "zeitlich_interpretation": 2.3
+        "zeitlich_interpretation": 2.8
       }
     }
   },
